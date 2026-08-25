@@ -1,0 +1,7 @@
+workshop_id,workshop_date,location,partner_type,language_support,capacity,status,delivered_flag
+WS-001,2026-09-08,Box Hill Library,Library,English,40,Delivered,Y
+WS-002,2026-09-12,Nunawading Senior Centre,Senior Centre,English,35,Delivered,Y
+WS-003,2026-09-17,Glen Waverley Community Hub,Community Centre,Mandarin support,45,Delivered,Y
+WS-004,2026-09-22,Ringwood Library,Library,English,30,Delivered,Y
+WS-005,2026-09-29,Doncaster Senior Citizens Club,Senior Centre,Cantonese support,35,Scheduled,N
+WS-006,2026-10-03,Mitcham Community House,Community Centre,English,30,Scheduled,N

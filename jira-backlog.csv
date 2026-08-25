@@ -1,0 +1,25 @@
+Issue Key,Issue Type,Epic Link,Summary,Description,Priority,Story Points,Status,Sprint,Acceptance Criteria
+SSPW-1,Epic,,Content Development,Create and maintain workshop education content for senior scam prevention,High,,To Do,Workflow Planning Sprint,
+SSPW-2,Story,SSPW-1,Research common scams affecting older Australians,Review public Scamwatch and National Anti-Scam Centre resources and identify priority scam types for workshop content,High,3,To Do,Workflow Planning Sprint,"Priority scam types documented; sources listed; content risks noted"
+SSPW-3,Story,SSPW-1,Create scam-prevention presentation,Develop accessible slide content for a 60-minute session,High,5,To Do,Workflow Planning Sprint,"Slides cover red flags, pause-and-check steps, reporting channels, and examples"
+SSPW-4,Story,SSPW-1,Develop safety tips handout,Create printable participant handout with plain-English safety checklist,High,3,To Do,Workflow Planning Sprint,"Handout is plain-English, printable, and reviewed by content owner"
+SSPW-5,Story,SSPW-1,Define active scam referral pathway,Document facilitator response when a participant may be experiencing an active scam,Critical,5,To Do,Workflow Planning Sprint,"Referral steps are approved; facilitators know what not to collect; escalation contacts listed"
+SSPW-6,Epic,,Logistics and Promotion,Coordinate venues, registration, accessibility support, and promotion,High,,To Do,Workflow Planning Sprint,
+SSPW-7,Story,SSPW-6,Secure workshop venue,Confirm accessible venue for pilot workshop,High,3,To Do,Workflow Planning Sprint,"Venue is confirmed; capacity recorded; accessibility checklist complete"
+SSPW-7a,Sub-task,SSPW-7,Contact community centres,Contact shortlisted venues and request availability,Medium,,To Do,Workflow Planning Sprint,"At least three venue options contacted"
+SSPW-7b,Sub-task,SSPW-7,Confirm venue availability,Confirm preferred date, room, equipment, and accessibility,High,,To Do,Workflow Planning Sprint,"Venue confirmation captured in readiness checklist"
+SSPW-7c,Sub-task,SSPW-7,Finalise booking details,Confirm booking owner, room setup, arrival time, and cancellation policy,High,,To Do,Workflow Planning Sprint,"Booking details shared with delivery team"
+SSPW-8,Story,SSPW-6,Promote workshop to senior centres,Coordinate promotion through partner newsletters, posters, council channels, and phone referrals,High,3,To Do,Workflow Planning Sprint,"Promotion checklist complete; channel dates recorded"
+SSPW-9,Story,SSPW-6,Prepare registration materials,Create privacy-safe registration form and assisted-entry process,High,5,To Do,Workflow Planning Sprint,"Form captures required fields only; privacy review complete"
+SSPW-10,Story,SSPW-6,Create workshop readiness checklist,Build checklist for venue, facilitator, materials, registrations, and referral sheet,High,3,To Do,Workflow Planning Sprint,"Checklist is usable for every pilot session"
+SSPW-11,Epic,,Workshop Delivery,Deliver workshops, capture outcomes, and improve the model,High,,To Do,Workflow Planning Sprint,
+SSPW-12,Story,SSPW-11,Conduct workshop presentation,Deliver the workshop using approved content and run sheet,Critical,5,To Do,Workflow Planning Sprint,"Workshop delivered; run sheet followed; issues logged"
+SSPW-13,Story,SSPW-11,Distribute handouts and resources,Provide take-home materials and trusted reporting contacts,High,2,To Do,Workflow Planning Sprint,"All attendees receive handout or accessible alternative"
+SSPW-14,Story,SSPW-11,Collect attendee feedback,Capture confidence ratings, satisfaction, and improvement suggestions,High,3,To Do,Workflow Planning Sprint,"Feedback response rate captured; ratings entered into dataset"
+SSPW-15,Story,SSPW-11,Record attendance and no-shows,Capture registered, attended, and no-show counts for dashboard reporting,High,2,To Do,Workflow Planning Sprint,"Attendance data complete for workshop ID"
+SSPW-16,Story,SSPW-11,Create Power BI dashboard,Create dashboard specification and dataset for sponsor review,Medium,5,To Do,Workflow Planning Sprint,"Dashboard shows sessions, attendance, confidence uplift, referrals, locations"
+SSPW-17,Story,SSPW-11,Run lessons learned review,Document improvement actions after pilot delivery,Medium,3,To Do,Workflow Planning Sprint,"Lessons learned log completed with owners and due dates"
+SSPW-18,Task,,Set up Confluence documentation space,Create page tree for charter, requirements, process, UAT, RAID, and reporting,Medium,2,To Do,Workflow Planning Sprint,"Confluence page structure mirrors BA project pack"
+SSPW-19,Task,,Complete privacy review of forms,Review registration and feedback templates against data minimisation principles,High,3,To Do,Workflow Planning Sprint,"Privacy officer signs off or actions recorded"
+SSPW-20,Task,,Prepare sponsor demo,Prepare a short walkthrough of Jira board, process, and dashboard,Medium,2,To Do,Workflow Planning Sprint,"Demo script and artefact links ready"
+
